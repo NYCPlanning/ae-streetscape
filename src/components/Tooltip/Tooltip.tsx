@@ -24,8 +24,15 @@ export const Tooltip = ({
       <chakra.div
         onMouseEnter={setIsLabelOpen.on}
         onMouseLeave={setIsLabelOpen.off}
+        onFocus={setIsLabelOpen.on}
+        onBlur={(event) => {
+          if (!event.currentTarget.contains(event.relatedTarget)) {
+            setIsLabelOpen.off();
+          }
+        }}
         onTouchStart={setIsLabelOpen.toggle}
         ref={ref}
+        tabIndex={0}
         width={"fit-content"}
       >
         {children}

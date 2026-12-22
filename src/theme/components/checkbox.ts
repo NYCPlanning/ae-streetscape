@@ -15,6 +15,11 @@ const baseStyleControl = defineStyle(() => {
       borderColor: "primary.500",
       backgroundColor: "primary.500",
     },
+    _focusVisible: {
+      outline: "2px solid",
+      outlineColor: "state.focus",
+      outlineOffset: "2px",
+    },
     _hover: {
       borderColor: "brand.800",
       backgroundColor: "brand.800",

@@ -19,7 +19,7 @@ export const Medium: Story = {
   args: {
     variant: "base",
     size: "md",
-    isChecked: false,
+    defaultChecked: false,
     isDisabled: false,
     children: "Medium checkbox label",
   },
@@ -29,7 +29,7 @@ export const Small: Story = {
   args: {
     variant: "base",
     size: "sm",
-    isChecked: false,
+    defaultChecked: false,
     isDisabled: false,
     children: "Small checkbox label",
   },

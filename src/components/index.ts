@@ -15,6 +15,7 @@ export * from "./Tabs";
 export * from "./Table";
 export * from "./Toast";
 export * from "./Transitions";
+export * from "./Link";
 export * from "./Modal";
 export * from "./Skeleton";
 export * from "./Slider";

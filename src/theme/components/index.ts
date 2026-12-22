@@ -16,6 +16,7 @@ import { drawerTheme } from "./drawer";
 import { sliderTheme } from "./slider";
 import { tableTheme } from "./table";
 import { tabsTheme } from "./tabs";
+import { linkTheme } from "./link";
 import { modalTheme } from "./modal";
 import { skeletonTheme } from "./skeleton";
 import { tooltipTheme } from "./tooltip";
@@ -42,6 +43,7 @@ export const components = {
   Slider: sliderTheme,
   Table: tableTheme,
   Tabs: tabsTheme,
+  Link: linkTheme,
   Modal: modalTheme,
   Skeleton: skeletonTheme,
   Tooltip: tooltipTheme,

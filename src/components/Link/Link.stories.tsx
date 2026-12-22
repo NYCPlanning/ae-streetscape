@@ -1,6 +1,6 @@
 import type { Meta, StoryObj } from "@storybook/react";
 import { getThemingArgTypes } from "@chakra-ui/storybook-addon";
-import { ChevronLeftIcon, ChevronRightIcon, ExternalLinkIcon } from "../Icon";
+import { ChevronLeftIcon, ChevronRightIcon } from "../Icon";
 import { Link } from "./Link";
 import { theme } from "../../theme";
 
@@ -12,6 +12,7 @@ const meta = {
     ...getThemingArgTypes(theme, "Link"),
     children: { type: "string" },
     isExternal: { control: "boolean" },
+    hideExternalIcon: { control: "boolean" },
     leftIcon: { control: false },
     rightIcon: { control: false },
   },
@@ -28,13 +29,21 @@ export const Primary: Story = {
   },
 };
 
-// isExternal opens the link in a new tab and adds screen reader text
+// isExternal opens the link in a new tab and adds an icon and screen reader text
 export const External: Story = {
   args: {
     href: "https://www.nyc.gov/site/planning/index.page",
     isExternal: true,
     children: "Department of City Planning",
-    rightIcon: <ExternalLinkIcon />,
+  },
+};
+
+export const ExternalWithoutIcon: Story = {
+  args: {
+    href: "https://www.nyc.gov/site/planning/index.page",
+    isExternal: true,
+    hideExternalIcon: true,
+    children: "Department of City Planning",
   },
 };
 

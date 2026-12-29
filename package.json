@@ -16,13 +16,12 @@
     "typecheck": "tsc",
     "test-storybook": "test-storybook",
     "theme-typings": "chakra-cli tokens src/index.ts --strict-token-types --strict-component-types",
-    "watch:theme-typings": "npm run theme-typings -- --watch src/theme",
+    "watch:theme-typings": "node --watch-path=src/theme --watch-preserve-output node_modules/@opengovsg/chakra-cli/src/cli.js tokens src/index.ts --strict-token-types --strict-component-types",
     "commit": "git-cz",
     "prepare": "husky install"
   },
   "dependencies": {
     "@ark-ui/react": "^5.31.0",
-    "@chakra-ui/cli": "^2.4.1",
     "@chakra-ui/icons": "^2.2.4",
     "@chakra-ui/layout": "^2.3.1",
     "@chakra-ui/media-query": "^3.3.0",
@@ -31,6 +30,7 @@
     "@chakra-ui/theme-tools": "^2.2.6",
     "@emotion/react": "^11.14.0",
     "@emotion/styled": "^11.14.1",
+    "@opengovsg/chakra-cli": "^2.5.8",
     "framer-motion": "^10.16.4",
     "react": "^18.2.0",
     "react-dom": "^18.2.0"
